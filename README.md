@@ -47,7 +47,7 @@ Output: embeddings ready for indexing.
 
 ## 4. vectorstore.ipynb – Vector Stores & Retrieval
 
-Goal: Store embeddings and query them efficiently.
+Store embeddings and query them efficiently.
 
 - DocArrayInMemorySearch – in-memory (fast, volatile)
 - Chroma – persistent (saves to disk with persist_directory)
